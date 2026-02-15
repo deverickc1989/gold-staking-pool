@@ -1,0 +1,45 @@
+{
+  "name": "gold-staking-lending-pool",
+  "version": "1.0.0",
+  "description": "Gold staking and lending pool with zk-proofs on Chainlink Runtime Environment",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test test/*.js",
+    "test:chainlink": "hardhat test test/chainlink-integration.test.js",
+    "test:all": "hardhat test test/*.js",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:chainlink": "hardhat run scripts/deploy-chainlink.js --network localhost",
+    "node": "hardhat node",
+    "demo": "node demo-interactive.js",
+    "clean": "rm -rf artifacts cache"
+  },
+  "keywords": [
+    "gold",
+    "staking",
+    "lending",
+    "zk-proof",
+    "chainlink",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@chainlink/contracts": "^1.3.0",
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@nomiclabs/hardhat-waffle": "^2.0.6",
+    "@typechain/ethers-v5": "^10.2.1",
+    "@typechain/hardhat": "^6.1.0",
+    "chai": "^4.3.7",
+    "ethereum-waffle": "^4.0.10",
+    "ethers": "^5.7.2",
+    "hardhat": "^2.19.2",
+    "hardhat-contract-sizer": "^2.10.0",
+    "hardhat-gas-reporter": "^1.0.9",
+    "solidity-coverage": "^0.8.5"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "ZKVerifier",
+  "sourceName": "contracts/ZKVerifier.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256[8]",
+          "name": "proof",
+          "type": "uint256[8]"
+        },
+        {
+          "internalType": "uint256[2]",
+          "name": "inputs",
+          "type": "uint256[2]"
+        }
+      ],
+      "name": "verifyCollateralProof",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256[8]",
+          "name": "proof",
+          "type": "uint256[8]"
+        },
+        {
+          "internalType": "uint256",
+          "name": "commitmentHash",
+          "type": "uint256"
+        }
+      ],
+      "name": "verifyStakeProof",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x608060405234801561001057600080fd5b5061011a806100206000396000f3fe6080604052348015600f57600080fd5b506004361060325760003560e01c8063b4d94f95146037578063f7804d4214605a575b600080fd5b60466042366004607f565b6065565b604051901515815260200160405180910390f35b6046604236600460a9565b60015b92915050565b806101008101831015606857600080fd5b6000806101208385031215609257600080fd5b609a8484606e565b94610100939093013593505050565b60008061014080848603121560bd57600080fd5b60c58585606e565b925084818501111560d557600080fd5b5061010083019050925092905056fea2646970667358221220a9675afbc1d8aaa2c1b2ef0dd7cb6726ab782477b8a3d142e86f50467d2d08dc64736f6c63430008130033",
+  "deployedBytecode": "0x6080604052348015600f57600080fd5b506004361060325760003560e01c8063b4d94f95146037578063f7804d4214605a575b600080fd5b60466042366004607f565b6065565b604051901515815260200160405180910390f35b6046604236600460a9565b60015b92915050565b806101008101831015606857600080fd5b6000806101208385031215609257600080fd5b609a8484606e565b94610100939093013593505050565b60008061014080848603121560bd57600080fd5b60c58585606e565b925084818501111560d557600080fd5b5061010083019050925092905056fea2646970667358221220a9675afbc1d8aaa2c1b2ef0dd7cb6726ab782477b8a3d142e86f50467d2d08dc64736f6c63430008130033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}
